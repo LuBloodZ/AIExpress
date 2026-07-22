@@ -4,7 +4,9 @@
 // 07/21/2026
 import express from "express";
 import fetch from "node-fetch";
-const Quote = (await import("inspirational-quotes")).default;
+import { createRequire } from "module";
+const require = createRequire(import.meta.url);
+const quotesList = require("inspirational-quotes/data/data.json");
 const app = express();
 
 app.set("view engine", "ejs");
@@ -30,10 +32,12 @@ app.get("/applications", (req, res) => {
     res.render("applications");
 });
 
-// 5. AI Insights - Node package (quote) + Web API (advice)
+// 5. Inspirational quote - Node package (quote) + Web API (advice)
 app.get("/data", async (req, res) => {
-    // NODE PACKAGE: get a random quote object { text, author }
-    let quote = Quote.getRandomQuote();
+    // NODE PACKAGE: pick a random quote from the package's quote list
+    // (each has text + from) - a fresh one every reload
+    let randomIndex = Math.floor(Math.random() * quotesList.length);
+    let quote = quotesList[randomIndex];
 
     // WEB API: fetch a random piece of advice
     let apiAdvice = "";
