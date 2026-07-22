@@ -1,0 +1,56 @@
+<%- include('partials/header') %>
+<%- include('partials/nav') %>
+
+<main>
+    <aside>
+        <h2>Contents</h2>
+        <ol>
+            <li><a href="#what-is-nn">What are Neural Networks?</a></li>
+            <li><a href="#structure">Structure</a></li>
+            <li><a href="#types-nn">Types</a></li>
+            <li><a href="#sources">Sources</a></li>
+        </ol>
+        <blockquote>
+            "Neural networks are the foundation of deep learning, and deep learning is the foundation of modern AI."
+            <br>- Yann LeCun
+        </blockquote>
+    </aside>
+
+    <section>
+        <h2 id="what-is-nn">What are Neural Networks?</h2>
+        <img src="/img/neural_network.png" alt="Neural Network diagram" width="400">
+        <p>
+            Artificial Neural Networks (ANNs) are computer systems loosely based on how the brain
+            works. They're built out of layers of connected "neurons" (basically little nodes) that
+            take in information, do some math on it, and pass the result along to the next layer.
+        </p>
+        <p>
+            Neural networks are what power Deep Learning, and they're behind a lot of the big AI
+            wins you've probably heard about - stuff like recognizing images, understanding language,
+            and AIs that can play games at a superhuman level.
+        </p>
+
+        <h2 id="structure">Structure of a Neural Network</h2>
+        <p>Most neural networks are made up of three kinds of layers:</p>
+        <ul>
+            <li><strong>Input Layer:</strong> This is where the raw data comes in, like the pixel values of an image.</li>
+            <li><strong>Hidden Layers:</strong> The middle layers that do the actual processing through weighted connections.</li>
+            <li><strong>Output Layer:</strong> Where the final answer comes out, like whether the image is a "cat" or a "dog."</li>
+        </ul>
+
+        <h2 id="types-nn">Types of Neural Networks</h2>
+        <ul>
+            <li><strong>Convolutional Neural Networks (CNN):</strong> These are the go-to for images and computer vision.</li>
+            <li><strong>Recurrent Neural Networks (RNN):</strong> Built for data that comes in sequences, like text or speech.</li>
+            <li><strong>Generative Adversarial Networks (GAN):</strong> Used to create new data, like those realistic fake images you see online.</li>
+            <li><strong>Transformers:</strong> The design behind big language models like ChatGPT and Claude.</li>
+        </ul>
+
+        <h2 id="sources">Sources</h2>
+        <ul>
+            <li><a href="https://www.ibm.com/topics/neural-networks">IBM - What is a Neural Network?</a></li>
+        </ul>
+    </section>
+</main>
+
+<%- include('partials/footer') %>

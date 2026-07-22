@@ -1,0 +1,86 @@
+<%- include('partials/header') %>
+<%- include('partials/nav') %>
+
+<main>
+    <aside>
+        <h2>Contents</h2>
+        <ol>
+            <li><a href="#what-is-ml">What is ML?</a></li>
+            <li><a href="#types-ml">Types of ML</a></li>
+            <li><a href="#how-it-works">How it Works</a></li>
+            <li><a href="#sources">Sources</a></li>
+        </ol>
+        <blockquote>
+            "Machine learning is the field of study that gives computers the ability to learn without being explicitly programmed."
+            <br>- Arthur Samuel, 1959
+        </blockquote>
+    </aside>
+
+    <section>
+        <h2 id="what-is-ml">What is Machine Learning?</h2>
+        <img src="/img/machine_learning.png" alt="Machine Learning diagram" width="400">
+        <p>
+            Machine Learning (ML) is a part of AI that's all about letting computers learn from
+            data instead of being told exactly what to do. Rather than a programmer writing out
+            every rule by hand, you feed the system a bunch of examples and it figures out the
+            patterns on its own, then uses those patterns to make predictions or decisions.
+        </p>
+
+        <h2 id="types-ml">Types of Machine Learning</h2>
+        <ul>
+            <li><strong>Supervised Learning:</strong> You train the model on data that already has the right answers attached (labeled data). A classic example is spam detection.</li>
+            <li><strong>Unsupervised Learning:</strong> The data has no labels, so the model just looks for patterns or groups on its own.</li>
+            <li><strong>Reinforcement Learning:</strong> The model learns by trial and error, getting rewards when it does something right.</li>
+        </ul>
+
+        <h2 id="how-it-works">How Machine Learning Works</h2>
+        <p>
+            The basic process usually goes like this: you collect your data and clean it up so there
+            aren't errors messing things up. Then you split it into a training set and a testing set.
+            The model learns from the training set, and you use the testing set it hasn't seen before
+            to check how well it actually does.
+        </p>
+        <p>
+            There are a bunch of common algorithms like Linear Regression, Decision Trees,
+            Random Forests, and Support Vector Machines. Each one is better at certain kinds of
+            problems, so which one you pick really depends on what you're trying to do.
+        </p>
+
+        <table>
+            <tr id="table-header">
+                <td><strong>Algorithm</strong></td>
+                <td><strong>Type</strong></td>
+                <td><strong>Common Use</strong></td>
+            </tr>
+            <tr class="table-row">
+                <td>Linear Regression</td>
+                <td>Supervised</td>
+                <td>Predicting numbers (e.g. house prices)</td>
+            </tr>
+            <tr class="table-row">
+                <td>Decision Tree</td>
+                <td>Supervised</td>
+                <td>Classification problems</td>
+            </tr>
+            <tr class="table-row">
+                <td>K-Means</td>
+                <td>Unsupervised</td>
+                <td>Grouping similar data</td>
+            </tr>
+            <tr class="table-row">
+                <td>Q-Learning</td>
+                <td>Reinforcement</td>
+                <td>Game playing agents</td>
+            </tr>
+        </table>
+
+        <h2 id="sources">Sources</h2>
+        <ul>
+            <li><a href="https://www.ibm.com/topics/machine-learning">IBM - What is Machine Learning?</a></li>
+            <li><a href="https://www.coursera.org/articles/what-is-machine-learning">Coursera - What Is Machine Learning?</a></li>
+            <li><a href="https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained">MIT Sloan - Machine learning, explained</a></li>
+        </ul>
+    </section>
+</main>
+
+<%- include('partials/footer') %>
